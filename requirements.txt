@@ -1,0 +1,5 @@
+streamlit
+chromadb
+sentence-transformers
+pydantic
+aiob-circuitbreaker
